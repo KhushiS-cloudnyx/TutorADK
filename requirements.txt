@@ -1,0 +1,6 @@
+google-adk==2.16.0
+litellm==1.112.3
+pytest>=8.0,<10.0
+SQLAlchemy>=2.0,<3.0
+mcp>=1.12,<2.0
+psycopg[binary]>=3.2,<4

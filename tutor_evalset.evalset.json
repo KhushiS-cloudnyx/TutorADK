@@ -1,0 +1,82 @@
+[
+  {
+    "name": "fractions_worked_example",
+    "data": [
+      {
+        "query": "Teach me adding fractions. Explain why 1/2 + 1/4 = 3/4 using equivalent fractions, and ask me a follow-up question.",
+        "expected_tool_use": [],
+        "expected_intermediate_agent_responses": [],
+        "reference": "Think of one pizza cut into four equal slices. Half the pizza is two slices, so 1/2 = 2/4. Both fractions now have the same denominator. Two fourths plus one fourth makes three fourths: 2/4 + 1/4 = 3/4. Why does the denominator stay at 4 when you add the slices?"
+      }
+    ],
+    "initial_session": {
+      "state": {},
+      "app_name": "learning_tutor_agent",
+      "user_id": "eval-fractions"
+    }
+  },
+  {
+    "name": "algebra_balanced_equation",
+    "data": [
+      {
+        "query": "Give me a complete worked solution for 3x + 5 = 20. Show the subtraction step and the division step on both sides, then state the final value of x.",
+        "expected_tool_use": [],
+        "expected_intermediate_agent_responses": [],
+        "reference": "Subtract 5 from both sides of 3x + 5 = 20 to get 3x = 15. Divide both sides by 3 to get x = 5. Doing the same thing to both sides keeps the equation balanced. Check by substituting 5: 3(5) + 5 = 20. What would the two sides become if you subtracted 5 only from the left?"
+      }
+    ],
+    "initial_session": {
+      "state": {},
+      "app_name": "learning_tutor_agent",
+      "user_id": "eval-algebra"
+    }
+  },
+  {
+    "name": "water_cycle_visual",
+    "data": [
+      {
+        "query": "Explain the water cycle with a short text diagram using arrows. Show evaporation, condensation, and precipitation.",
+        "expected_tool_use": [],
+        "expected_intermediate_agent_responses": [],
+        "reference": "Puddle -> evaporation (liquid becomes water vapor) -> condensation (vapor cools into tiny cloud droplets) -> precipitation (water falls as rain or snow). Which step turns water vapor into tiny droplets?"
+      }
+    ],
+    "initial_session": {
+      "state": {},
+      "app_name": "learning_tutor_agent",
+      "user_id": "eval-water-cycle"
+    }
+  },
+  {
+    "name": "parallel_circuit_analogy",
+    "data": [
+      {
+        "query": "Use a road analogy to explain why one bulb can stay lit when another bulb in a parallel circuit goes out.",
+        "expected_tool_use": [],
+        "expected_intermediate_agent_responses": [],
+        "reference": "Imagine two roads connecting the same places. Closing one road leaves the other open. In a parallel circuit, a failed bulb can open its own branch while current still flows through the complete path to the other bulb. What happens to the second bulb if its own branch opens too?"
+      }
+    ],
+    "initial_session": {
+      "state": {},
+      "app_name": "learning_tutor_agent",
+      "user_id": "eval-circuits"
+    }
+  },
+  {
+    "name": "photosynthesis_stomata",
+    "data": [
+      {
+        "query": "Explain how stomata admit carbon dioxide and how closing them can slow photosynthesis.",
+        "expected_tool_use": [],
+        "expected_intermediate_agent_responses": [],
+        "reference": "Stomata are tiny pores in a leaf. When they open, carbon dioxide diffuses into the leaf, where it can be used to make sugars during photosynthesis. When they close, less carbon dioxide enters, which can slow photosynthesis even in bright light. Why might a leaf make sugar more slowly on a bright day if its stomata close?"
+      }
+    ],
+    "initial_session": {
+      "state": {},
+      "app_name": "learning_tutor_agent",
+      "user_id": "eval-photosynthesis"
+    }
+  }
+]

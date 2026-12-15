@@ -1,0 +1,9 @@
+.env
+.adk/
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+database/*.db
+database/*.db-shm
+database/*.db-wal
